@@ -1,0 +1,199 @@
+body{
+    margin: 0%;
+    padding: 0%;
+    width: 100vw;
+    height: 100vh;
+    background-color:black;
+}
+.nav{
+    margin: 0%;
+    padding: 0%;
+    width: 100vw;
+    height: 15vh;
+    /* background-color:rgb(100, 52, 52); */
+    position: relative;
+}
+.nav a img{
+    width: 11vw;
+    height: 20vh;
+    position: absolute;
+    top: -2vh;
+    left: 1.5vw;
+}
+.nav .title{
+    color: coral;
+    font-family: "Playfair Display", serif;
+    font-size: clamp(30px, 3vw, 72px);
+    /* line-height: 0.92; */
+    position: absolute;
+    top: -2vh;
+    left: 13vw;
+}
+.nav .title em{
+    color: white;
+}
+.pages{
+    margin: 0%;
+    padding: 0%;
+    width: 35vw;
+    height: 15vh;
+    /* background-color: black; */
+    position: absolute;
+    top: 0%;
+    right: 0;
+    /* display: flex;
+    align-items: center;
+
+    justify-content: space-evenly; */
+}
+.pages .i1{
+    width:5vw ;
+    height: 10vh;
+    /* background-color:cadetblue; */
+    position: absolute;
+    top:  2.5vh;
+    left: 0;
+    box-shadow: 0px 2px 0px coral;
+}
+.pages .i2{
+    width:5vw ;
+    height: 10vh;
+    /* background-color:cadetblue; */
+     position: absolute;
+    top: 2.5vh;
+    left: 7vw;
+}
+
+.pages .i3{
+    width:5vw ;
+    height: 10vh;
+    /* background-color:cadetblue; */
+    position: absolute;
+    top: 2.5vh;
+    left: 14vw;
+}
+.pages .i4{
+    width:5vw ;
+    height: 10vh;
+    /* background-color:cadetblue; */
+     position: absolute;
+    top: 2.5vh;
+    left: 21vw;
+}
+
+.pages .i5{
+    width:5vw ;
+    height: 10vh;
+    /* background-color:cadetblue; */
+    position: absolute;
+    top: 2.5vh;
+    left: 28vw;
+}
+.i1 a img{
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0.7vh;
+    left: 0.2vw;
+}
+.i2 a img{
+    width: 5vw;
+    height: 14vh;
+    position: absolute;
+    top: 0.2vh;
+    left: 0.2vw;
+}
+.i3 a img{
+    width: 7vw;
+    height: 14vh;
+    position: absolute;
+    top: 0.2vh;
+    left: -1vw;
+}
+.i4 a img{
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 2.2vh;
+    left: 0.2vw;
+}
+.i5 a img{
+    width: 3vw;
+    height: 7vh;
+    position: absolute;
+    top: 2.3vh;
+    left: 0.9vw;
+}
+.hero{
+    width: 60vw;
+    height: 80vh;
+    /* background-color: chocolate; */
+    position: absolute;
+    top: 20vh;
+    left: 0;
+}
+.hero h1{
+    font-family: "Playfair Display", serif;
+    font-size: clamp(55px, 7vw, 72px);
+    color: white;
+    position: absolute;
+    left: 5vw;
+}
+.hero p{
+    color: dimgrey;
+    position: absolute;
+    top:35vh ;
+    left:7vw ;
+}
+.hero .quote{
+    position: absolute;
+    top: 60vh;
+    left: 15vw;
+    color:gray;
+}
+.hero h1 em{
+    color: coral;
+}
+.hero h1 span{
+    color: coral;
+}
+.main-img{
+    width: 40vw;
+    height: 80vh;
+    /* background-color: darkgoldenrod; */
+    position: absolute;
+    top: 15vh;
+    right: 0;
+    ;
+    
+}
+.main-img img{
+    width: 40vw;
+    height: 80vh;
+    position: absolute;
+    right: 1vw;
+    border-radius: 3vw;
+}
+.hero .order{
+    width: 11vw;
+    height: 7vh;
+    background-color: coral;
+    border-radius: 0.5vw;
+    border: 0;
+    position: absolute;
+    top: 50vh;
+    left: 10vw;
+    font-size:larger;
+}
+.hero .menu{
+    width: 11vw;
+    height: 7vh;
+    background-color: coral;
+    border-radius: 0.5vw;
+    border: 0;
+    position: absolute;
+    top: 50vh;
+    left: 30vw;
+    font-size:larger;
+    
+}
